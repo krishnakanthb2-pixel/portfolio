@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KrishnaKanth B — Portfolio</title>
+<meta name="claude:search" content="Personal portfolio website of KrishnaKanth B, a senior software engineer working with React, Next.js, TypeScript and AWS. Shows selected projects, skills, experience, education and contact details on a single scrolling page.">
+<style>
+:root{--bg:#f7f8fa;--card:#fff;--ink:#14181f;--mute:#566072;--line:#e2e6ec;--acc:#1f5fd0}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1216;--card:#181d24;--ink:#e9edf3;--mute:#9aa5b5;--line:#2a313b;--acc:#7aa9ff}}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,sans-serif}
+main,nav{max-width:880px;margin:0 auto;padding:0 20px}
+a{color:var(--acc)}
+nav{display:flex;gap:18px;flex-wrap:wrap;padding-top:18px;font-size:14px}
+nav a{text-decoration:none}
+section{padding:44px 0;border-bottom:1px solid var(--line)}
+h1{font-size:clamp(34px,7vw,56px);line-height:1.1;letter-spacing:-.02em}
+h2{font-size:24px;margin-bottom:18px}
+h3{font-size:18px;line-height:1.35}
+.mute{color:var(--mute)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px;margin-bottom:16px}
+ul{padding-left:18px;margin-top:10px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.tags span{border:1px solid var(--line);border-radius:99px;padding:2px 12px;font-size:13px}
+.btn{display:inline-block;border:1px solid var(--acc);border-radius:8px;padding:9px 18px;text-decoration:none;margin:18px 10px 0 0}
+.btn.main{background:var(--acc);color:var(--bg)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+<main>
+<section>
+<h1>KrishnaKanth B</h1>
+<p style="font-size:20px;margin-top:10px">Senior Software Engineer · React.js, Next.js, TypeScript, AWS</p>
+<p class="mute" style="margin-top:14px;max-width:640px">5+ years building production web applications. I led the separation of Rubriq into a standalone product and built micro frontend applications used by 500+ employees at Bechtel.</p>
+<a class="btn main" href="#projects">See my work</a><a class="btn" href="#contact">Contact me</a>
+</section>
+
+<section id="projects">
+<h2>Selected projects</h2>
+<article class="card">
+<h3>Rubriq — standalone product launch</h3>
+<p class="mute">American Journal Experts · MPS Limited</p>
+<ul>
+<li>Led the repository separation from AJE.com and launched <a href="https://rubriq.com" target="_blank" rel="noopener">rubriq.com</a>, owning the release end to end.</li>
+<li>Built and maintained the Rubriq Word Add-in in Next.js.</li>
+<li>Improved frontend performance with code splitting, lazy loading and tuning.</li>
+<li>Containerized frontend apps with Docker and deployed them on Kubernetes.</li>
+</ul>
+<div class="tags"><span>React.js</span><span>Next.js</span><span>Redux</span><span>TypeScript</span><span>AWS</span><span>Docker</span><span>Kubernetes</span></div>
+</article>
+<article class="card">
+<h3>Digital Enterprise Program — micro frontends</h3>
+<p class="mute">Bechtel Corporation · ITC Infotech</p>
+<ul>
+<li>Built 3 independent server-side rendered apps on a Podium micro frontend architecture.</li>
+<li>Delivered an application used by 500+ internal employees to review materials, quality, 3D views and project designs.</li>
+<li>Architected the frontend to handle millions of records without degrading the DOM.</li>
+</ul>
+<div class="tags"><span>React.js</span><span>Next.js</span><span>Node.js</span><span>GraphQL</span><span>Podium</span><span>MongoDB</span><span>Neo4j</span></div>
+</article>
+<article class="card">
+<h3>E-Office — paperless file management</h3>
+<p class="mute">ECART Soft Labs</p>
+<ul><li>Built e-File, Knowledge Management and Personnel Information Management modules to digitize manual file handling.</li></ul>
+<div class="tags"><span>C#</span><span>ASP.NET Core</span><span>SQL</span></div>
+</article>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<div class="card"><h3>Frontend</h3><p class="mute">React.js, Next.js, TypeScript, JavaScript, Redux, SSR, Micro Frontends, HTML5, CSS3, SCSS, Material UI, Chakra UI, styled-components, Bootstrap</p></div>
+<div class="card"><h3>Backend and APIs</h3><p class="mute">Node.js, Python, FastAPI, GraphQL, REST, JWT, OAuth2, C#, .NET Core</p></div>
+<div class="card"><h3>Cloud, DevOps and data</h3><p class="mute">AWS, Docker, Kubernetes (EKS/AKS), Terraform, Ansible, GitHub Actions, GitLab CI, Jenkins, SQL, MongoDB, Neo4j</p></div>
+<div class="card"><h3>Practices and tools</h3><p class="mute">Agile, code reviews, performance optimization, mentoring, Git, GitHub Copilot, Claude, Cursor</p></div>
+</section>
+
+<section id="experience">
+<h2>Experience and education</h2>
+<p><b>Senior Software Engineer</b>, MPS Limited<br><span class="mute">06/2024 – 03/2026</span></p>
+<p style="margin-top:14px"><b>Associate IT Consultant</b>, ITC Infotech<br><span class="mute">12/2021 – 04/2024</span></p>
+<p style="margin-top:14px"><b>Junior Developer</b>, ECART Soft Labs<br><span class="mute">06/2020 – 11/2021</span></p>
+<p style="margin-top:14px"><b>B.Tech. Civil Engineering</b>, Visvodaya Engineering College, Kavali<br><span class="mute">2013 – 2017</span></p>
+</section>
+
+<section id="contact" style="border:0">
+<h2>Contact</h2>
+<p>Email: <a href="mailto:krishnakanthb2@gmail.com">krishnakanthb2@gmail.com</a></p>
+<p>LinkedIn: <a href="https://linkedin.com/in/krishna-kanth-reddy-3173aa302" target="_blank" rel="noopener">linkedin.com/in/krishna-kanth-reddy-3173aa302</a></p>
+</section>
+</main>
+</body>
+</html>
